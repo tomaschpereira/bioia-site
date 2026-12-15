@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BIOIA — Assistente Académico. Aprende, pratica e prepara-te para os exames.">
+  <title>BIOIA — Assistente Académico</title>
+  <style>
+    :root {
+      --navy: #102744;
+      --blue: #1769aa;
+      --cyan: #35b9d5;
+      --ink: #203047;
+      --muted: #64748b;
+      --bg: #f4f8fc;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      width: 100%;
+      background: var(--white);
+      border-bottom: 1px solid #e5edf5;
+    }
+    .nav {
+      max-width: 1050px;
+      margin: auto;
+      padding: 18px 22px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      color: white;
+      font-weight: 800;
+      font-size: 17px;
+      background: linear-gradient(135deg, var(--blue), var(--cyan));
+      box-shadow: 0 6px 16px #1769aa30;
+    }
+    .brand { font-size: 19px; font-weight: 800; color: var(--navy); }
+    .brand small {
+      display: block;
+      margin-top: 3px;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--muted);
+      letter-spacing: .3px;
+    }
+    main {
+      width: 100%;
+      max-width: 1050px;
+      margin: auto;
+      padding: 76px 22px 84px;
+      text-align: center;
+    }
+    .tag {
+      display: inline-block;
+      padding: 8px 13px;
+      border-radius: 30px;
+      background: #e5f6fb;
+      color: #137b9b;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .5px;
+    }
+    h1 {
+      max-width: 760px;
+      margin: 23px auto 16px;
+      color: var(--navy);
+      font-size: clamp(36px, 7vw, 62px);
+      line-height: 1.08;
+      letter-spacing: -1.8px;
+    }
+    h1 span { color: var(--blue); }
+    .intro {
+      max-width: 610px;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.7;
+    }
+    .actions {
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .button {
+      display: inline-block;
+      padding: 14px 23px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      transition: transform .2s, box-shadow .2s;
+    }
+    .button:hover { transform: translateY(-2px); }
+    .primary {
+      color: white;
+      background: var(--blue);
+      box-shadow: 0 8px 20px #1769aa35;
+    }
+    .secondary {
+      color: var(--navy);
+      background: white;
+      border: 1px solid #dce7f1;
+    }
+    .note {
+      margin: 48px auto 0;
+      max-width: 660px;
+      padding: 20px;
+      border: 1px solid #e1ebf4;
+      border-radius: 14px;
+      background: white;
+      color: #52647a;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    footer {
+      padding: 22px;
+      text-align: center;
+      color: #8090a3;
+      font-size: 12px;
+      background: white;
+      border-top: 1px solid #e5edf5;
+    }
+    @media (max-width: 520px) {
+      main { padding-top: 58px; }
+      .intro { font-size: 15px; }
+      .button { width: 100%; max-width: 280px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <div class="logo" aria-hidden="true">B</div>
+      <div class="brand">BIOIA<small>ASSISTENTE ACADÉMICO</small></div>
+    </div>
+  </header>
+
+  <main>
+    <div class="tag">APRENDER • PRATICAR • EVOLUIR</div>
+    <h1>O teu caminho para <span>aprender mais</span> começa aqui.</h1>
+    <p class="intro">
+      Bem-vindo à BIOIA, o teu assistente académico.
+      Um espaço de apoio ao estudo, criado para ajudar estudantes
+      a aprender, praticar e preparar-se melhor para os exames.
+    </p>
+    <div class="actions">
+      <a class="button primary" href="mailto:contacto@bioia.ao?subject=Quero%20conhecer%20a%20BIOIA">Começar</a>
+      <a class="button secondary" href="#sobre">Conhecer a BIOIA</a>
+    </div>
+    <section class="note" id="sobre">
+      <strong>Estamos a construir algo para a educação.</strong><br>
+      Esta é a primeira versão da página da BIOIA. Em breve, poderemos
+      acrescentar disciplinas, exercícios e simulados.
+    </section>
+  </main>
+
+  <footer>© 2026 BIOIA — Assistente Académico. Todos os direitos reservados.</footer>
+</body>
+</html>
