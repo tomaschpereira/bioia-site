@@ -3,19 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="BIOIA — Assistente Académico. Aprende, pratica e prepara-te para os exames.">
-  <title>BIOIA — Assistente Académico</title>
+  <meta name="description" content="Sua Universidade — preparação e orientação para o ingresso na Faculdade de Medicina em Angola.">
+  <meta name="theme-color" content="#102744">
+  <title>Sua Universidade — O teu caminho para a Faculdade de Medicina</title>
   <style>
     :root {
       --navy: #102744;
       --blue: #1769aa;
-      --cyan: #35b9d5;
+      --gold: #c9a65b;
       --ink: #203047;
       --muted: #64748b;
       --bg: #f4f8fc;
       --white: #ffffff;
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
       min-height: 100vh;
@@ -31,69 +33,78 @@
       border-bottom: 1px solid #e5edf5;
     }
     .nav {
-      max-width: 1050px;
+      max-width: 1180px;
       margin: auto;
-      padding: 18px 22px;
+      padding: 15px 22px;
       display: flex;
       align-items: center;
       gap: 12px;
     }
     .logo {
-      width: 42px;
-      height: 42px;
+      width: 44px;
+      height: 44px;
       border-radius: 12px;
       display: grid;
       place-items: center;
       color: white;
       font-weight: 800;
-      font-size: 17px;
-      background: linear-gradient(135deg, var(--blue), var(--cyan));
+      font-size: 20px;
+      background: linear-gradient(135deg, var(--navy), var(--blue));
       box-shadow: 0 6px 16px #1769aa30;
     }
     .brand { font-size: 19px; font-weight: 800; color: var(--navy); }
     .brand small {
       display: block;
       margin-top: 3px;
-      font-size: 11px;
-      font-weight: 500;
+      font-size: 10px;
+      font-weight: 700;
       color: var(--muted);
-      letter-spacing: .3px;
+      letter-spacing: 1px;
     }
     main {
       width: 100%;
-      max-width: 1050px;
-      margin: auto;
-      padding: 76px 22px 84px;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 18px 58px;
+      flex: 1;
+    }
+    .cover {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 18px;
+      box-shadow: 0 16px 42px rgba(16, 39, 68, .16);
+    }
+    .intro {
+      max-width: 820px;
+      margin: 34px auto 0;
       text-align: center;
     }
     .tag {
       display: inline-block;
       padding: 8px 13px;
       border-radius: 30px;
-      background: #e5f6fb;
-      color: #137b9b;
+      background: #e8f1fb;
+      color: var(--blue);
       font-size: 12px;
       font-weight: 700;
       letter-spacing: .5px;
     }
     h1 {
-      max-width: 760px;
-      margin: 23px auto 16px;
+      margin: 18px auto 12px;
       color: var(--navy);
-      font-size: clamp(36px, 7vw, 62px);
-      line-height: 1.08;
-      letter-spacing: -1.8px;
+      font-size: clamp(28px, 5vw, 42px);
+      line-height: 1.12;
+      letter-spacing: -1px;
     }
-    h1 span { color: var(--blue); }
-    .intro {
-      max-width: 610px;
+    .intro p {
       margin: 0 auto;
       color: var(--muted);
-      font-size: 17px;
+      font-size: 16px;
       line-height: 1.7;
     }
     .actions {
-      margin-top: 30px;
+      margin-top: 22px;
       display: flex;
       justify-content: center;
       gap: 12px;
@@ -101,14 +112,12 @@
     }
     .button {
       display: inline-block;
-      padding: 14px 23px;
+      padding: 13px 21px;
       border-radius: 10px;
       text-decoration: none;
       font-size: 14px;
       font-weight: 700;
-      transition: transform .2s, box-shadow .2s;
     }
-    .button:hover { transform: translateY(-2px); }
     .primary {
       color: white;
       background: var(--blue);
@@ -120,15 +129,16 @@
       border: 1px solid #dce7f1;
     }
     .note {
-      margin: 48px auto 0;
-      max-width: 660px;
-      padding: 20px;
+      margin: 34px auto 0;
+      max-width: 760px;
+      padding: 19px;
       border: 1px solid #e1ebf4;
       border-radius: 14px;
       background: white;
       color: #52647a;
       font-size: 14px;
       line-height: 1.6;
+      text-align: center;
     }
     footer {
       padding: 22px;
@@ -138,40 +148,52 @@
       background: white;
       border-top: 1px solid #e5edf5;
     }
-    @media (max-width: 520px) {
-      main { padding-top: 58px; }
-      .intro { font-size: 15px; }
-      .button { width: 100%; max-width: 280px; }
+    @media (max-width: 600px) {
+      main { padding: 16px 12px 42px; }
+      .cover { border-radius: 12px; }
+      .intro { margin-top: 26px; }
+      .intro p { font-size: 15px; }
+      .button { width: 100%; max-width: 300px; text-align: center; }
     }
   </style>
 </head>
 <body>
   <header>
     <div class="nav">
-      <div class="logo" aria-hidden="true">B</div>
-      <div class="brand">BIOIA<small>ASSISTENTE ACADÉMICO</small></div>
+      <div class="logo" aria-hidden="true">SU</div>
+      <div class="brand">SUA UNIVERSIDADE<small>PREPARAÇÃO PARA MEDICINA</small></div>
     </div>
   </header>
 
   <main>
-    <div class="tag">APRENDER • PRATICAR • EVOLUIR</div>
-    <h1>O teu caminho para <span>aprender mais</span> começa aqui.</h1>
-    <p class="intro">
-      Bem-vindo à BIOIA, o teu assistente académico.
-      Um espaço de apoio ao estudo, criado para ajudar estudantes
-      a aprender, praticar e preparar-se melhor para os exames.
-    </p>
-    <div class="actions">
-      <a class="button primary" href="mailto:contacto@bioia.ao?subject=Quero%20conhecer%20a%20BIOIA">Começar</a>
-      <a class="button secondary" href="#sobre">Conhecer a BIOIA</a>
-    </div>
-    <section class="note" id="sobre">
-      <strong>Estamos a construir algo para a educação.</strong><br>
-      Esta é a primeira versão da página da BIOIA. Em breve, poderemos
-      acrescentar disciplinas, exercícios e simulados.
+    <img
+      class="cover"
+      src="capa-sua-universidade.jpg"
+      alt="Dois estudantes num campus universitário, junto de livros de Língua Portuguesa, Matemática, Física, Química e Biologia e um estetoscópio."
+      fetchpriority="high"
+    >
+
+    <section class="intro" id="sobre">
+      <div class="tag">PREPARAÇÃO • INFORMAÇÃO • ORIENTAÇÃO</div>
+      <h1>O teu caminho para a Faculdade de Medicina começa aqui.</h1>
+      <p>
+        Um espaço de apoio aos candidatos que desejam ingressar pela primeira vez
+        no curso de Medicina em Angola. Prepara-te para os exames, conhece as
+        instituições de ensino superior e acompanha informações sobre inscrições,
+        prazos e requisitos de candidatura.
+      </p>
+      <div class="actions">
+        <a class="button primary" href="mailto:contacto@bioia.ao?subject=Quero%20saber%20mais%20sobre%20Sua%20Universidade">Entrar em contacto</a>
+        <a class="button secondary" href="#sobre">Conhecer o projeto</a>
+      </div>
+      <section class="note">
+        <strong>O teu futuro começa com informação e preparação.</strong><br>
+        Estamos a preparar este espaço para ajudar candidatos a tomar decisões
+        mais informadas sobre o ingresso em Medicina.
+      </section>
     </section>
   </main>
 
-  <footer>© 2026 BIOIA — Assistente Académico. Todos os direitos reservados.</footer>
+  <footer>© 2026 Sua Universidade. Todos os direitos reservados.</footer>
 </body>
 </html>
