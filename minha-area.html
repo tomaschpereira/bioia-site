@@ -58,12 +58,4 @@ document.getElementById('clearProgress').addEventListener('click',()=>{
   studentData.sessions=[];studentData.quizScores=[];saveStudentData(studentData);updateStudentDashboard();document.getElementById('profileMessage').textContent='O histórico foi reiniciado.';
  }
 });
-const previousAnswer=answer;
-answer=function(index){
- previousAnswer(index);
- if(answered&&qi===questions.length-1){
-  studentData.quizScores.push({score,total:questions.length,date:new Date().toISOString()});
-  saveStudentData(studentData);updateStudentDashboard();
- }
-};
 updateStudentDashboard();</script></body></html>
